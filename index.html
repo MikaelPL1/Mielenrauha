@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <title>Mielenrauha Countdown</title>
+</head>
+<body>
+    <div class="bg-shape bg-shape-1" aria-hidden="true"></div>
+    <div class="bg-shape bg-shape-2" aria-hidden="true"></div>
+
+    <main class="countdown-shell">
+        <h1 class="headline">Aikaa mielen rauhaan:</h1>
+        <p class="date-range">16.03.2026 -> 27.03.2026</p>
+
+        <section class="timer-card" aria-live="polite">
+            <div id="timer" class="timer-grid">
+                <article class="time-unit">
+                    <span id="days" class="time-value">00</span>
+                    <span class="time-label">Paivaa</span>
+                </article>
+                <article class="time-unit">
+                    <span id="hours" class="time-value">00</span>
+                    <span class="time-label">Tuntia</span>
+                </article>
+                <article class="time-unit">
+                    <span id="minutes" class="time-value">00</span>
+                    <span class="time-label">Minuuttia</span>
+                </article>
+                <article class="time-unit">
+                    <span id="seconds" class="time-value">00</span>
+                    <span class="time-label">Sekuntia</span>
+                </article>
+            </div>
+
+            <div class="progress-wrap" aria-hidden="true">
+                <div id="progress" class="progress-bar"></div>
+            </div>
+
+            <p id="status" class="status-text"></p>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
